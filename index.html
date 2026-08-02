@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Pramila ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="petals" aria-hidden="true"></div>
+
+  <section id="lockScreen" class="screen active">
+    <div class="card lock-card">
+      <div class="rose-icon">🌹</div>
+      <h1>A Little Surprise For You</h1>
+      <p>Enter the secret password to open your birthday surprise.</p>
+      <input id="passwordInput" type="password" placeholder="Secret password" autocomplete="off" />
+      <button id="unlockBtn">Open My Surprise ❤️</button>
+      <p id="errorText" class="error"></p>
+    </div>
+  </section>
+
+  <section id="introScreen" class="screen">
+    <div class="intro-wrap">
+      <div class="bloom">🌹</div>
+      <h2>Welcome, My Thangkam ❤️</h2>
+      <button id="startBtn">Start the Surprise 🎵</button>
+    </div>
+  </section>
+
+  <main id="mainContent" class="hidden">
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A special day for a very special person</p>
+        <h1>Happy Birthday, Pramila ❤️</h1>
+        <p class="subtitle">May your face always be filled with happiness and your heart with peace.</p>
+      </div>
+    </section>
+
+    <section class="photo-section">
+      <div class="photo-card reveal">
+        <img src="photo1.jpeg" alt="Pramila" />
+      </div>
+      <div class="photo-card reveal">
+        <img src="photo2.jpeg" alt="Pramila smiling" />
+      </div>
+    </section>
+
+    <section class="message-section">
+      <div class="message-card reveal">
+        <h2>Hey Thangkam… 🌹</h2>
+        <p><strong>Wishing you a very Happy Birthday, my love! ❤️🎂</strong></p>
+
+        <p>Honestly, I never imagined that someone as caring, responsible, and incredibly strong as you would become a part of my life.</p>
+
+        <p>You are not just my partner; you are the greatest blessing and the most precious gift I have ever received.</p>
+
+        <p>Your strength inspires me every single day. No matter how difficult life becomes, you always stand strong, and that is something I truly admire about you.</p>
+
+        <p>From today onwards, I want to see only happiness on your beautiful face. Your smile means everything to me, and I pray that it never fades.</p>
+
+        <p>I always wish to be by your side, to support you, protect you, and make sure you never have to face life alone.</p>
+
+        <p>May Allah bless you with endless happiness, good health, peace, and a life filled with beautiful moments.</p>
+
+        <blockquote>
+          “After every hardship comes ease.”
+          <span>— Qur'an 94:5–6</span>
+        </blockquote>
+
+        <p>No matter how difficult the journey has been, I truly believe that your happiest days are still ahead.</p>
+
+        <p><strong>Happy Birthday once again, my Thangkam. ❤️</strong></p>
+        <p>Stay happy, stay blessed, and keep smiling. I will always pray for your happiness.</p>
+
+        <div class="ending">Forever, you will always be the most precious blessing in my life. I Love You. ❤️</div>
+      </div>
+    </section>
+
+    <footer>Made with love for Pramila 🌹</footer>
+  </main>
+
+  <audio id="bgMusic" src="anbe-en-anbe.mp3" loop></audio>
+  <button id="musicToggle" class="music-toggle hidden" aria-label="Toggle music">🎵</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
